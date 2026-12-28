@@ -15,7 +15,7 @@
 >For more information, please refer to the [LICENSE](LICENSE) file.
 
 [![Latest Release](https://img.shields.io/github/v/release/Ivy-Apps/ivy-wallet)](https://github.com/Ivy-Apps/ivy-wallet/releases)
-[![APK](https://github.com/Ivy-Apps/ivy-wallet/actions/workflows/apk.yml/badge.svg)](https://github.com/Ivy-Apps/ivy-wallet/actions/workflows/apk.yml)
+[![Android CI](https://github.com/MarcoRuta/my-wallet/actions/workflows/ci.yml/badge.svg)](https://github.com/MarcoRuta/my-wallet/actions/workflows/ci.yml)
 [![Telegram Group](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+ETavgioAvWg4NThk)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
@@ -52,22 +52,11 @@ Ivy Wallet may lack some of the features you're looking for, but it truly shines
 > To support our free open source project, please give it a star. ⭐
 > This means a lot to us. Thank you so much! [![GitHub Repo stars](https://img.shields.io/github/stars/Ivy-Apps/ivy-wallet?style=social)](https://github.com/Ivy-Apps/ivy-wallet/stargazers)
 
-## Project Requirements
+## Development of this fork
 
-- Java 17+
-- The **latest stable** Android Studio (for easy install use [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/))
+`MarcoRuta/my-wallet` is an independent fork of [Ivy Wallet](https://github.com/Ivy-Apps/ivy-wallet), originally developed by Ivy Apps and its contributors. The notice above describes the upstream project. This fork uses the [GPL-3.0 license](LICENSE).
 
-### Initialize the project
-
-**1. Fork and clone the repo**
-
-Instructions in [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-### Need help?
-
-Join our Telegram community and drop a message in the "Development" topic.
-
-[![Telegram Group](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+ETavgioAvWg4NThk)
+Start with the [project documentation](docs/README.md), [development setup](docs/development.md), or [contribution workflow](CONTRIBUTING.md). Debug APKs from successful runs are available in [this fork's Android CI](https://github.com/MarcoRuta/my-wallet/actions/workflows/ci.yml).
 
 ## Learning Materials
 
@@ -105,8 +94,7 @@ Make sure to check out our short **[Developer Guidelines 🏗️](docs/Guideline
 - [Gradle KTS](https://docs.gradle.org/current/userguide/kotlin_dsl.html) (Kotlin DSL)
 - [Gradle convention plugins](https://docs.gradle.org/current/samples/sample_convention_plugins.html) (build logic)
 - [Gradle version catalogs](https://developer.android.com/build/migrate-to-catalogs) (dependencies versions)
-- [GitHub Actions](https://github.com/Ivy-Apps/ivy-wallet/actions) (CI/CD)
-- [Fastlane](https://fastlane.tools/) (uploads the app to the Google Play Store)
+- [GitHub Actions](https://github.com/MarcoRuta/my-wallet/actions) (debug builds and tests)
 
 ### Other
 - [Firebase Crashlytics](https://firebase.google.com/products/crashlytics) (stability monitoring)

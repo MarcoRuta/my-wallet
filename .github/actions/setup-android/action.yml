@@ -1,0 +1,17 @@
+name: Set up Android build
+description: Use the fork's JDK, Android SDK packages, and Gradle wrapper.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00 # v4.7.1
+      with:
+        distribution: temurin
+        java-version: '17'
+
+    - uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+      with:
+        cmdline-tools-version: '14742923'
+        log-accepted-android-sdk-licenses: false
+        packages: platform-tools platforms;android-35 platforms;android-36 build-tools;35.0.0
+
+    - uses: gradle/actions/setup-gradle@748248ddd2a24f49513d8f472f81c3a07d4d50e1 # v4.4.4
