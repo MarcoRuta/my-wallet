@@ -1,15 +1,11 @@
-#!/bin/bash
+#!/usr/bin/env bash
+set -euo pipefail
 
-# -------------------
-# 0. ROOT DIRECTORY CHECK
-# -------------------
-
-# Check if the script is being run from the root directory of the repo
-if [ ! -f "settings.gradle.kts" ]; then
-    echo "ERROR:"
-    echo "Please run this script from the root directory of the repo."
-    exit 1
-fi
-
-
-./gradlew testDebugUnitTest || exit 0
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
+exec ./gradlew testDebugUnitTest \
+    :ci-actions:base:test \
+    :ci-actions:issue-assign:test \
+    :ci-actions:issue-create-comment:test \
+    :ci-actions:compose-stability:test \
+    :ci-actions:pr-description-check:test \
+    "$@"
